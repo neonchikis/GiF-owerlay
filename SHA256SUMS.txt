@@ -1,0 +1,17 @@
+373ce88a6ce632071bb9164b4a7e9938e94803137126c2720fc8b268e9a3b702  GIF-Overlay-1.1.3/BUILD_VERIFICATION.md
+a7e9ac4b78d874cd26c22390330caad7465a46c2603f4b4ac9e858dbeff5d8ce  GIF-Overlay-1.1.3/GIF-Overlay-Setup-1.1.3.exe
+7db939a1ba564bdc83dbe4039ce6ed9c70bfafca3dc2bb852e13368f1c9e1c83  GIF-Overlay-1.1.3/GIF-Overlay.exe
+3545220d45c2f29b19e24c9e7d1dea7017fd265579a7f7beaefc14b90059f776  GIF-Overlay-1.1.3/LICENSE.txt
+78dd758c7b243163afc81fa60631488cf3beda7fcc3df1707e80d4b4b9327e45  GIF-Overlay-1.1.3/README_RU.md
+ef1c881254b583ed56f8f4d0ca8f7abf1f9a0b712458b8031e8fc743c7a94e9b  GIF-Overlay-1.1.3/source/.clang-format
+3545220d45c2f29b19e24c9e7d1dea7017fd265579a7f7beaefc14b90059f776  GIF-Overlay-1.1.3/source/LICENSE.txt
+78dd758c7b243163afc81fa60631488cf3beda7fcc3df1707e80d4b4b9327e45  GIF-Overlay-1.1.3/source/README_RU.md
+c900aeac3fe7f4999ec66dc45c1abe3a369af58a5b33ec11be3107a66b602d98  GIF-Overlay-1.1.3/source/build.sh
+af5658505be310d61f0b995f6539031421ba478addf3e4fc67b5a76b29105e22  GIF-Overlay-1.1.3/source/installer.nsi
+f1c35c6ed668ca94faf228bac7c4d24614bb8000c7c22b3512c4647c2753327d  GIF-Overlay-1.1.3/source/resources/app.rc
+8faec61f3258c61daeda550ab0c6732a1c7ce29b2390fe32e3797542859b1695  GIF-Overlay-1.1.3/source/server/README.md
+cabf626780b6353025e0dc7b03f590a488ab0dd6046b46daaa1e1e6ae999fe7c  GIF-Overlay-1.1.3/source/server/migration.sql
+5bd9f6b4dd8699a50bac4b8d103ed51fc6a4c43ef5b3cd8dfccc6baa67e5926f  GIF-Overlay-1.1.3/source/server/overlay_presets.php
+12d26084306d7f518155898c73fac82ebed795475b3afc3869c24da7787e25b3  GIF-Overlay-1.1.3/source/server/patches/presets-write-scope.patch
+0c52492efa93cbd6aace763da79674ed27d00483c7e94ce290267d0962c299f1  GIF-Overlay-1.1.3/source/server/upgrade_1.1.0.sql
+7f089bc7141014932aa3db1bee19b63db33705851506de427096c2f780bef243  GIF-Overlay-1.1.3/source/src/gif_overlay.cpp

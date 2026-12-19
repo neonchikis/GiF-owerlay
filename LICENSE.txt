@@ -1,0 +1,9 @@
+GIF-Overlay
+
+© 2026 B1T-soft (команда разработчиков-энтузиастов).
+
+The installer and source are supplied for the GIF-Overlay project.
+The source code is included in this package. No warranty is provided.
+
+The Windows application uses the operating system's built-in Win32, GDI+,
+WinHTTP, and DPAPI APIs. The project has no additional runtime dependency.

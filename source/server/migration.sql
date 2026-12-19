@@ -1,0 +1,21 @@
+CREATE TABLE IF NOT EXISTS gif_overlay_presets (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+ user_id INT NOT NULL,
+ username VARCHAR(63) NOT NULL,
+ name VARCHAR(80) NOT NULL,
+ description VARCHAR(500) NOT NULL DEFAULT '',
+ file_name VARCHAR(64) NOT NULL,
+ file_size INT UNSIGNED NOT NULL DEFAULT 0,
+ sha256 CHAR(64) NOT NULL,
+ bar_color CHAR(7) NOT NULL DEFAULT '#17191F',
+ border_color CHAR(7) NOT NULL DEFAULT '#F1F3F7',
+ bar_scale DECIMAL(4,2) NOT NULL DEFAULT 1.00,
+ gif_scale DECIMAL(4,2) NOT NULL DEFAULT 1.00,
+ downloads INT UNSIGNED NOT NULL DEFAULT 0,
+ is_public TINYINT(1) NOT NULL DEFAULT 1,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ PRIMARY KEY (id),
+ KEY idx_public_created (is_public, created_at),
+ KEY idx_user_id (user_id),
+ UNIQUE KEY uq_file_name (file_name)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

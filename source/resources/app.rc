@@ -1,0 +1,29 @@
+#include <windows.h>
+#define IDI_EMPTY_ICON 101
+IDI_EMPTY_ICON ICON "dist/no-icon.ico"
+
+1 VERSIONINFO
+ FILEVERSION 1,1,3,0
+ PRODUCTVERSION 1,1,3,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "CompanyName", "B1T-soft\0"
+   VALUE "FileDescription", "GIF-Overlay\0"
+   VALUE "FileVersion", "1.1.3\0"
+   VALUE "InternalName", "GIF-Overlay\0"
+   VALUE "OriginalFilename", "GIF-Overlay.exe\0"
+   VALUE "ProductName", "GIF-Overlay\0"
+   VALUE "ProductVersion", "1.1.3\0"
+   VALUE "LegalCopyright", "Copyright (C) 2026 B1T-soft\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0409, 1200
+ END
+END
