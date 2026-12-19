@@ -1,5 +1,5 @@
 # GIF-Overlay 1.1.3
-Read in Russian: `README_RU.md`.
+Read in Russian: `README.md`.
 An application for Windows 10/11 x64: it places looping GIFs over windows, keeps a click counter, and runs in the system tray.
 
 ## Installation and management
