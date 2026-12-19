@@ -1,6 +1,6 @@
 GIF-Overlay
 
-© 2026 B1T-soft (команда разработчиков-энтузиастов).
+© 2026 B1T-soft.
 
 The installer and source are supplied for the GIF-Overlay project.
 The source code is included in this package. No warranty is provided.
